@@ -1,4 +1,4 @@
-# 💰 Finance Tracker - AI-Powered Personal Finance Management (Group Project with [Ryan Hanif Dwihandoyo (Rayen142)](https://github.com/Rayen142))
+# 💰 Finance Tracker - AI-Powered Personal Finance Management (Group Project with [Sabilillah Ramaniya Widodo (sblrm)](https://github.com/sblrm))
 
 <div align="center">
 
@@ -490,6 +490,12 @@ I welcome contributions and collaboration! This project demonstrates my ability 
 [![Portfolio](https://img.shields.io/badge/Portfolio-sblrm.dev-FF5722?style=for-the-badge&logo=firefox&logoColor=white)](https://sblrm.dev)
 [![Email](https://img.shields.io/badge/Email-sabilillah.widodo@binus.ac.id-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sabilillah.widodo@binus.ac.id)
 [![GitHub](https://img.shields.io/badge/GitHub-sblrm-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sblrm)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sabilillah_Ramaniya_Widodo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ryan-hanif)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sblrm.dev-FF5722?style=for-the-badge&logo=firefox&logoColor=white)](https://github.com/Rayen142)
+[![Email](https://img.shields.io/badge/Email-sabilillah.widodo@binus.ac.id-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ryan.dwihandoyo@binus.ac.id)
+[![GitHub](https://img.shields.io/badge/GitHub-sblrm-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rayen142)
+
 
 ### 📱 Professional Availability
 
