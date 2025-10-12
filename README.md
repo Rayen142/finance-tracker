@@ -491,10 +491,10 @@ I welcome contributions and collaboration! This project demonstrates my ability 
 [![Email](https://img.shields.io/badge/Email-sabilillah.widodo@binus.ac.id-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sabilillah.widodo@binus.ac.id)
 [![GitHub](https://img.shields.io/badge/GitHub-sblrm-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sblrm)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sabilillah_Ramaniya_Widodo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ryan-hanif)
-[![Portfolio](https://img.shields.io/badge/Portfolio-sblrm.dev-FF5722?style=for-the-badge&logo=firefox&logoColor=white)](https://github.com/Rayen142)
-[![Email](https://img.shields.io/badge/Email-sabilillah.widodo@binus.ac.id-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ryan.dwihandoyo@binus.ac.id)
-[![GitHub](https://img.shields.io/badge/GitHub-sblrm-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rayen142)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ryan_Hanif_Dwihandoyo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ryan-hanif)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Rayen142.dev-FF5722?style=for-the-badge&logo=firefox&logoColor=white)](https://github.com/Rayen142)
+[![Email](https://img.shields.io/badge/Email-ryan.dwihandoyo@binus.ac.id-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ryan.dwihandoyo@binus.ac.id)
+[![GitHub](https://img.shields.io/badge/GitHub-Rayen142-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rayen142)
 
 
 ### 📱 Professional Availability
@@ -524,7 +524,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ### ⭐ If you found this project interesting, please give it a star!
 
 [![GitHub stars](https://img.shields.io/github/stars/sblrm/finance-tracker?style=social)](https://github.com/sblrm/finance-tracker/stargazers)
-
+[![GitHub stars](https://img.shields.io/github/stars/Rayen142/finance-tracker?style=social)](https://github.com/sblrm/finance-tracker/stargazers)
 </div>
 
 ---
@@ -533,6 +533,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **🚀 "Building the future, one line of code at a time" 🚀**
 
+*Made with 💙 by [Ryan Hanif Dwihandoyo](https://github.com/Rayen142)*
 *Made with 💙 by [Sabilillah Ramaniya Widodo](https://github.com/sblrm)*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=sblrm&label=Profile%20views&color=0e75b6&style=flat)
